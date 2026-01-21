@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Definições Rápidas",
+  "version": "1.0",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "api.js",
+        "xml2json.js",
+        "modal/modal.html",
+        "modal/modal.css",
+        "modal/modal.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

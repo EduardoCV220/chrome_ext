@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --secondary-text: #4d4a4a;
+  --scrollbar-theme: #c1c1c1;
+}
+
+/* Tema */
+[data-theme="dark"] {
+  --bg: #1e1e1e;
+  --text: #eaeaea;
+  --secondary-text: #797676;
+  --scrollbar-theme: #4a4a4a;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --text: #111111;
+  --secondary-text: #4d4a4a;
+  --scrollbar-theme: #c1c1c1;
+}
+
+@media only screen and (max-width: 600px) {
+  .modal {
+    scrollbar-color: var(--scrollbar-theme) transparent;
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px;
+    width: 20rem;
+    overflow-y: auto;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 8px;
+    position: relative;
+  }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+  .modal {
+    scrollbar-color: var(--scrollbar-theme) transparent;
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px;
+    width: 20rem;
+    overflow-y: auto;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 8px;
+    position: relative;
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width: 992px) {
+  .modal {
+    scrollbar-color: var(--scrollbar-theme) transparent;
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px;
+    width: 25rem;
+    overflow-y: auto;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 8px;
+    position: relative;
+  }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+  .modal {
+    scrollbar-color: var(--scrollbar-theme) transparent;
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px;
+    width: 30rem;
+    overflow-y: auto;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 8px;
+    position: relative;
+  }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  .modal {
+    scrollbar-color: var(--scrollbar-theme) transparent;
+    background: var(--bg);
+    color: var(--text);
+    padding: 40px;
+    width: 30rem;
+    overflow-y: auto;
+    margin-top: 2rem;
+    height: 20rem;
+    border-radius: 8px;
+    position: relative;
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#close {
+  position: absolute;
+  top: 8px;
+  z-index: 1;
+  color: var(--text);
+  right: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.dictionary {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.entry-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+.entry-word {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.entry-class {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--secondary-text);
+}
+
+.entry-definitions {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.entry-definitions li {
+  margin-bottom: 14px;
+}
+
+.entry-definitions p {
+  margin: 4px 0;
+  line-height: 1.55;
+}
+
+.entry-definitions em {
+  font-style: italic;
+  color: var(--secondary-text);
+}
