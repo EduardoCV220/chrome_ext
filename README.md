@@ -1,4 +1,4 @@
-# Extensão de Dicionario do Chrome
+# Extensão de Definições rapidas do Chrome
 
 Extensão criada para o uso simples de dicionario ao selecionar uma palavra no chrome.
 
